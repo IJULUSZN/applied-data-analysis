@@ -1,0 +1,1 @@
+Obtain the Happy Planet Index public data workbook and the Transparency International CPI 2025 data. The notebook expects the original HPI workbook and the prepared CPI workbook named `data/CPI2025_clean.xlsx`. See the load cell for the sheet and columns. The workbooks are distributed separately.
